@@ -11,6 +11,9 @@
 [submodule "geneticPoS"]
 	path = geneticPoS
 	url = https://github.com/DaikiKumakura/geneticPoS
+[submodule "geneticValidity"]
+	path = geneticValidity
+	url = https://github.com/DaikiKumakura/geneticValidity
 [submodule "pkident"]
 	path = pkident
 	url = https://github.com/DaikiKumakura/pkident
@@ -27,6 +30,3 @@
 	path = superslim
 	url = https://github.com/DaikiKumakura/superslim
 	subdir = r
-[submodule "targetaxes"]
-	path = targetaxes
-	url = https://github.com/DaikiKumakura/targetaxes
