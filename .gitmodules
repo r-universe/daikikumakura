@@ -27,3 +27,6 @@
 	path = superslim
 	url = https://github.com/DaikiKumakura/superslim
 	subdir = r
+[submodule "targetaxes"]
+	path = targetaxes
+	url = https://github.com/DaikiKumakura/targetaxes
